@@ -1,0 +1,59 @@
+body{
+    background-image: url(/img/bg1.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right top;
+    background-attachment: fixed;
+
+    
+    
+}
+#top{
+    text-align: left;
+    font-size: large;
+    color: rgb(255,82,0);
+    background-color: white;
+    box-shadow: 0px 3px 5px ;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 20px;
+    
+}   
+.container{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    background-color: white;
+    margin: auto;
+    width:auto;
+    border: 1px solid black;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+
+}
+.box{
+    padding: 8px;
+}
+.box{
+    border: 1px solid black;
+    margin: auto;
+    box-shadow: 3px 3px 5px grey;
+}
+.items{
+    display: flex;
+    font-size: 40px;
+    
+    
+}
+.samo{
+   width: 160px;
+    padding-right: 5px;
+}
+#items{
+    padding: 200px;
+    margin: auto;
+}
